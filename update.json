@@ -1,5 +1,5 @@
 {
-  "version": "0.2.1",
-  "sha256": "cc373c4feac81717509b372dbeee7af2c585e053daf3fc9e8fee4cc26f8ee897",
-  "notes": "GRS AI 专用统一接口；多模型并行；公开目录同步；正式接通 GitHub 在线更新渠道。"
+  "version": "0.3.0",
+  "sha256": "5ba602589756601bb09ebf9b73c3eec235b3e3d38238b9a610f43840752e74e7",
+  "notes": "新增模型自适应比例与1K/2K/4K；多比例批量任务；支持高级GPT Image自定义API像素；本地输出固定尺寸并保留原图；过滤不兼容参数。"
 }
